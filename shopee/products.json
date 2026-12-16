@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026/12/16 09:42",
+  "updatedAt": "2026/12/16 11:17",
   "items": [
     {
-      "id": "57022096150_1",
+      "id": "57022096150_0",
       "name": "【幸福貓】空氣鳳梨 巨型芒果小精靈 ionantha 'Curly Giant' 空鳳 附精美花牌 陽台散光植物",
       "variation": "巨型芒果小精靈/側芽,單植株",
       "price": "180",
@@ -10,7 +10,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820lh-mvwwgtjnlvy984"
     },
     {
-      "id": "56652307244_2",
+      "id": "56652307244_3",
       "name": "【幸福貓】空氣鳳梨 子彈變異 Tillandsia mitlaensis var. tulensis 空鳳 附花牌",
       "variation": "國際#子蛋變異/大,單植株",
       "price": "680",
@@ -50,7 +50,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820lh-mu5uw71m8jr474"
     },
     {
-      "id": "53802302163_12",
+      "id": "53802302163_13",
       "name": "【幸福貓】空氣鳳梨 小精靈x哈里斯 Tillandsia ionantha x harrisii 空鳳 附花牌 陽台散光",
       "variation": "小精靈x哈里斯,單植株",
       "price": "960",
@@ -74,7 +74,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820lh-mkdl1mesjf9gb9"
     },
     {
-      "id": "52254065081_18",
+      "id": "52254065081_19",
       "name": "【幸福貓】空氣鳳梨 德魯伊小精靈 Tillandsia ionantha 'Druid' 空鳳",
       "variation": "德魯伊小精靈/測芽,單植株",
       "price": "30",
@@ -82,7 +82,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l8-mtkdn8pbru2pcf"
     },
     {
-      "id": "51572398414_21",
+      "id": "51572398414_20",
       "name": "【幸福貓】空氣鳳梨 紫紅卡比 Tillandsia capitata 'Mauve' 空鳳 附精美花牌 陽台散光",
       "variation": "卡比紫紅,單植株",
       "price": "150",
@@ -98,7 +98,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l6-mqvbq709itq8c6"
     },
     {
-      "id": "51172399277_24",
+      "id": "51172399277_23",
       "name": "【幸福貓】空氣鳳梨 雨林版本 花電 Tillandsia 'Curly Slim' 空鳳 附精美花牌 陽台散光",
       "variation": "雨林花電,單植株",
       "price": "290",
@@ -122,7 +122,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztn-miwt2acde29uae"
     },
     {
-      "id": "48452327139_28",
+      "id": "48452327139_29",
       "name": "【幸福貓】空氣鳳梨 BC x 女王頭 Tillandsia 'Bea Correale' × caput-medusae",
       "variation": "實生 BC x 女王頭,單植株",
       "price": "380",
@@ -132,21 +132,13 @@
     {
       "id": "48212727022_30",
       "name": "【幸福貓】空氣鳳梨 硅藻杯墊 空鳳底座 硅藻土吸水墊 陽台散光 園藝資材 植物擺飾 簡約花托",
-      "variation": "樣式二",
-      "price": "150",
-      "stock": 10,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l5-mpue7pkqzw9773"
-    },
-    {
-      "id": "48212727022_31",
-      "name": "【幸福貓】空氣鳳梨 硅藻杯墊 空鳳底座 硅藻土吸水墊 陽台散光 園藝資材 植物擺飾 簡約花托",
       "variation": "樣式三",
       "price": "150",
       "stock": 10,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l7-mpue7pkspp8vbb"
     },
     {
-      "id": "48212727022_32",
+      "id": "48212727022_31",
       "name": "【幸福貓】空氣鳳梨 硅藻杯墊 空鳳底座 硅藻土吸水墊 陽台散光 園藝資材 植物擺飾 簡約花托",
       "variation": "樣式四",
       "price": "150",
@@ -154,7 +146,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l8-mpue7pkthslobd"
     },
     {
-      "id": "48212727022_33",
+      "id": "48212727022_32",
       "name": "【幸福貓】空氣鳳梨 硅藻杯墊 空鳳底座 硅藻土吸水墊 陽台散光 園藝資材 植物擺飾 簡約花托",
       "variation": "樣式一",
       "price": "150",
@@ -162,7 +154,15 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820li-mpudxu0hfr4e4e"
     },
     {
-      "id": "46169087428_35",
+      "id": "48212727022_33",
+      "name": "【幸福貓】空氣鳳梨 硅藻杯墊 空鳳底座 硅藻土吸水墊 陽台散光 園藝資材 植物擺飾 簡約花托",
+      "variation": "樣式二",
+      "price": "150",
+      "stock": 10,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l5-mpue7pkqzw9773"
+    },
+    {
+      "id": "46169087428_34",
       "name": "【幸福貓】空氣鳳梨 小精靈 瓜地馬拉 Tillandsia ionantha 'Guatemala' 空鳳 附花牌",
       "variation": "小精靈aka瓜地馬拉,單植株",
       "price": "59",
@@ -194,7 +194,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztg-mg0eb54edfyi93"
     },
     {
-      "id": "43902378969_42",
+      "id": "43902378969_41",
       "name": "【幸福貓】空氣鳳梨 多明尼加x福果小精靈 domingensis x ionantha 'Fuego' 空鳳",
       "variation": "多明尼加x福果小精靈/S,單植株",
       "price": "195",
@@ -210,15 +210,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk1-m9zbtofkpf7d2a"
     },
     {
-      "id": "43802406798_45",
-      "name": "【幸福貓】空氣鳳梨 電捲x霸王 雨林 Tillandsia streptophylla × xerographica",
-      "variation": "雨林 電捲x霸王（唯一）,單植株",
-      "price": "1800",
-      "stock": 0,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk9-maaw201a29hu4a"
-    },
-    {
-      "id": "43802378148_46",
+      "id": "43802378148_45",
       "name": "【幸福貓】空氣鳳梨 樹猴 Tillandsia duratii 空鳳 附防風雨花牌 陽台散光植物 捲葉香花品種",
       "variation": "樹猴,單植株/附鋁線",
       "price": "400",
@@ -226,7 +218,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk6-maaq9nw5m0j403"
     },
     {
-      "id": "43602396087_48",
+      "id": "43602396087_46",
       "name": "【幸福貓】空氣鳳梨 花電x旋轉提姆 國際 Tillandsia 'Curly Slim' x 'Twisted Tim'",
       "variation": "花電x旋轉提姆,單植株",
       "price": "350",
@@ -234,7 +226,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-maatn7b2olkg43"
     },
     {
-      "id": "43502937305_50",
+      "id": "43502937305_48",
       "name": "【幸福貓】空氣鳳梨 肯吉x羅西 Tillandsia kegeliana × rothii 空鳳 附花牌 陽台散光",
       "variation": "肯吉x羅西-側芽,單植株",
       "price": "190",
@@ -242,7 +234,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbka-mar5bqhptj6ge0"
     },
     {
-      "id": "43502784788_51",
+      "id": "43502784788_50",
       "name": "【幸福貓】空氣鳳梨 紅小犀牛X犀牛 Tillandsia pruinosa x seleriana 空鳳 附花牌",
       "variation": "犀牛x紅小犀牛,單植株",
       "price": "120",
@@ -258,7 +250,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-ma9aeow6qd0648"
     },
     {
-      "id": "43274996573_55",
+      "id": "43274996573_54",
       "name": "【幸福貓】空氣鳳梨 白精靈 Tillandsia ionantha 'White' 空鳳 附防風雨花牌 陽台散光植物",
       "variation": "白精靈,單植株",
       "price": "79",
@@ -266,7 +258,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l5-mvsjxwj83mdg4a"
     },
     {
-      "id": "43152932868_57",
+      "id": "43152932868_56",
       "name": "【幸福貓】空氣鳳梨 福果小精靈 Tillandsia ionantha 'Fuego' 空鳳 附防風雨花牌 陽台散光植物",
       "variation": "福果小精靈/小叢生,單植株",
       "price": "80",
@@ -274,7 +266,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkd-mar55uqdqriu13"
     },
     {
-      "id": "43152932868_59",
+      "id": "43152932868_58",
       "name": "【幸福貓】空氣鳳梨 福果小精靈 Tillandsia ionantha 'Fuego' 空鳳 附防風雨花牌 陽台散光植物",
       "variation": "福果小精靈/單芽,單植株",
       "price": "40",
@@ -282,7 +274,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk1-mar55uqds63a25"
     },
     {
-      "id": "42974993801_62",
+      "id": "42974993801_60",
       "name": "【幸福貓】空氣鳳梨 香檳x子彈 國際 Tillandsia chiapensis × mitlaensis 空鳳",
       "variation": "香檳x子彈/側芽,單植株",
       "price": "120",
@@ -290,7 +282,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztg-mg0cx1e3f7ref6"
     },
     {
-      "id": "42904348914_64",
+      "id": "42904348914_62",
       "name": "【幸福貓】空氣鳳梨 卡比他他 迷你紅 國際 Tillandsia capitata 'Mini Red' 空鳳",
       "variation": "卡比他他 迷你紅-側芽,單植株",
       "price": "150",
@@ -298,7 +290,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkb-maxkmgrs2agm9e"
     },
     {
-      "id": "42826853964_66",
+      "id": "42826853964_64",
       "name": "【幸福貓】空氣鳳梨 迷你電捲 Tillandsia diguetii 空鳳 附防風雨花牌 陽台散光植物",
       "variation": "迷你電捲/大,單植株",
       "price": "250",
@@ -306,7 +298,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81zte-mhmz31v532f964"
     },
     {
-      "id": "42826853964_68",
+      "id": "42826853964_66",
       "name": "【幸福貓】空氣鳳梨 迷你電捲 Tillandsia diguetii 空鳳 附防風雨花牌 陽台散光植物",
       "variation": "迷你電捲/小芽,單植株",
       "price": "120",
@@ -314,7 +306,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820le-mtkdebf3obnr40"
     },
     {
-      "id": "42811227859_69",
+      "id": "42811227859_68",
       "name": "【幸福貓】空氣鳳梨 阿根廷火麒麟 Tillandsia aizoides 'Argentina' 空鳳 附花牌",
       "variation": "單頭/阿根廷火麒麟/微枯葉（不挑款）",
       "price": "390",
@@ -322,7 +314,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7ra0l-mcwyuen2c6dced"
     },
     {
-      "id": "42802392127_70",
+      "id": "42802392127_69",
       "name": "【幸福貓】空氣鳳梨 卡比他他x柳葉 Tillandsia capitata × balbisiana 空鳳 附花牌",
       "variation": "卡比他他x柳葉/側芽,單植株",
       "price": "150",
@@ -330,7 +322,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-maavefcjz2j683"
     },
     {
-      "id": "42524996356_72",
+      "id": "42524996356_71",
       "name": "【幸福貓】空氣鳳梨 伊莎貝爾 Tillandsia 'Sweet Isabel' 空鳳 附防風雨花牌 陽台散光",
       "variation": "伊莎貝爾,單植株",
       "price": "89",
@@ -362,7 +354,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7ra0g-mbhnr62oj0gj55"
     },
     {
-      "id": "42077636520_80",
+      "id": "42077636520_79",
       "name": "【幸福貓】空氣鳳梨 小章魚 Tillandsia bulbosa 空鳳 附防風雨花牌 陽台散光植物 懶人植物",
       "variation": "小章魚,單植株",
       "price": "80",
@@ -370,7 +362,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820lc-mm444jt9lvk0e6"
     },
     {
-      "id": "42011240512_82",
+      "id": "42011240512_81",
       "name": "【幸福貓】空氣鳳梨 阿根廷彈頭 Tillandsia pedicellata 'Argentina' 空鳳 附花牌",
       "variation": "單頭/阿根廷蛋頭/微枯葉（不挑款）",
       "price": "290",
@@ -378,12 +370,20 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7ra0n-mcwz2dzhsy80ad"
     },
     {
-      "id": "41902932575_83",
+      "id": "41902932575_82",
       "name": "【幸福貓】空氣鳳梨 大天堂 Tillandsia pseudobaileyi 空鳳 附防風雨花牌 陽台散光植物",
       "variation": "大天堂,單植株",
       "price": "59",
       "stock": 3,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk9-mar5cuhhalzq65"
+    },
+    {
+      "id": "41902397185_84",
+      "name": "【幸福貓】空氣鳳梨 軟葉卡比 Tillandsia capitata 空鳳 附精美花牌 陽台散光植物",
+      "variation": "軟葉卡比/大,單植株",
+      "price": "480",
+      "stock": 1,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820lc-mvyatkd3fw9423"
     },
     {
       "id": "41902397185_86",
@@ -402,15 +402,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820lf-mvyb04ahf09455"
     },
     {
-      "id": "41902397185_90",
-      "name": "【幸福貓】空氣鳳梨 軟葉卡比 Tillandsia capitata 空鳳 附精美花牌 陽台散光植物",
-      "variation": "軟葉卡比/大,單植株",
-      "price": "480",
-      "stock": 1,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820lc-mvyatkd3fw9423"
-    },
-    {
-      "id": "41752397578_92",
+      "id": "41752397578_91",
       "name": "【幸福貓】空氣鳳梨 巨型白章魚 Tillandsia bulbosa White Giant 空鳳 附精美花牌",
       "variation": "巨型白章魚/側芽,單植株",
       "price": "99",
@@ -418,7 +410,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbke-maawjczhhgeu50"
     },
     {
-      "id": "41652406393_93",
+      "id": "41652406393_92",
       "name": "【幸福貓】空氣鳳梨 阿朱伊交種 Tillandsia araujei Hybrid 空鳳 附精美花牌 陽台散光",
       "variation": "阿朱伊交種,單植株",
       "price": "60",
@@ -426,7 +418,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk4-maauj1r31fenba"
     },
     {
-      "id": "41553279327_95",
+      "id": "41553279327_94",
       "name": "【幸福貓】空氣鳳梨 蜜桃小精靈x貝利藝 Tillandsia ionantha Peach × baileyi 空鳳",
       "variation": "蜜桃小精靈x貝利藝,單植株",
       "price": "170",
@@ -434,7 +426,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-mar4oi57pppyaf"
     },
     {
-      "id": "41537098040_98",
+      "id": "41537098040_96",
       "name": "【幸福貓】空氣鳳梨 手榴彈小精靈 ionantha 'Hand Bomb' Guatemala 空鳳 附精美花牌",
       "variation": "手榴彈小精靈,單植株",
       "price": "120",
@@ -442,7 +434,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l4-mw31dn9juc5l51"
     },
     {
-      "id": "41451498319_99",
+      "id": "41451498319_98",
       "name": "【幸福貓】空氣鳳梨 大型精靈 Tillandsia ionantha 空鳳 附精美花牌 陽台散光植物",
       "variation": "大型精靈/側芽,單植株",
       "price": "39",
@@ -450,7 +442,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l6-mvskc01f5k3u5d"
     },
     {
-      "id": "41451498319_101",
+      "id": "41451498319_100",
       "name": "【幸福貓】空氣鳳梨 大型精靈 Tillandsia ionantha 空鳳 附精美花牌 陽台散光植物",
       "variation": "大型精靈/大,單植株",
       "price": "79",
@@ -474,7 +466,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkd-mar588mg0j9242"
     },
     {
-      "id": "40874996170_107",
+      "id": "40874996170_106",
       "name": "【幸福貓】空氣鳳梨 群生小精靈 Tillandsia ionantha 空鳳 附精美花牌 陽台散光植物",
       "variation": "群生小精靈,單植株",
       "price": "110",
@@ -482,15 +474,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81zti-mg0d6au5c00e54"
     },
     {
-      "id": "40802374069_110",
-      "name": "【幸福貓】空氣鳳梨 卡比橘x電捲 capitata 'Orange' × streptophylla 空鳳",
-      "variation": "卡比橘x電捲（側芽/小）,單植株",
-      "price": "195",
-      "stock": 0,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81zto-mfjccb5x4por13"
-    },
-    {
-      "id": "40802374069_112",
+      "id": "40802374069_109",
       "name": "【幸福貓】空氣鳳梨 卡比橘x電捲 capitata 'Orange' × streptophylla 空鳳",
       "variation": "卡比橘x電捲（側芽/大）,單植株",
       "price": "435",
@@ -498,7 +482,15 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk4-maaqy5xguvxs59"
     },
     {
-      "id": "40752396764_114",
+      "id": "40802374069_111",
+      "name": "【幸福貓】空氣鳳梨 卡比橘x電捲 capitata 'Orange' × streptophylla 空鳳",
+      "variation": "卡比橘x電捲（側芽/小）,單植株",
+      "price": "195",
+      "stock": 0,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81zto-mfjccb5x4por13"
+    },
+    {
+      "id": "40752396764_113",
       "name": "【幸福貓】空氣鳳梨 雞爪 Tillandsia glabrior 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "雞爪,單植株",
       "price": "90",
@@ -506,7 +498,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-maauvurwcldrb8"
     },
     {
-      "id": "40751493616_116",
+      "id": "40751493616_114",
       "name": "【幸福貓】空氣鳳梨 藍眼德魯伊小精靈 Tillandsia ionantha 'Blue Eyed Druid' 空鳳",
       "variation": "藍眼德魯伊小精靈,單植株",
       "price": "79",
@@ -514,7 +506,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkd-m9zco6dhzzki88"
     },
     {
-      "id": "40751493616_118",
+      "id": "40751493616_116",
       "name": "【幸福貓】空氣鳳梨 藍眼德魯伊小精靈 Tillandsia ionantha 'Blue Eyed Druid' 空鳳",
       "variation": "藍眼德魯伊小精靈/多芽,單植株",
       "price": "140",
@@ -522,7 +514,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7ra0r-mdfs85ll2up3ef"
     },
     {
-      "id": "40552267559_120",
+      "id": "40552267559_118",
       "name": "【幸福貓】空氣鳳梨 拉美拉 Tillandsia ramellae 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "拉美拉/小,單植株",
       "price": "780",
@@ -538,7 +530,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7ra0u-mbg1d7t2u62xc0"
     },
     {
-      "id": "40202391856_124",
+      "id": "40202391856_123",
       "name": "【幸福貓】空氣鳳梨 小狐尾變異 Tillandsia funckiana var. recurvifolia 空鳳",
       "variation": "小狐尾變異,單植株",
       "price": "70",
@@ -546,7 +538,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztj-mjm98hjihhc7de"
     },
     {
-      "id": "40101498268_126",
+      "id": "40101498268_124",
       "name": "【幸福貓】空氣鳳梨 女王頭x大天堂 caput-medusae x pseudobaileyi 空鳳 附精美花牌",
       "variation": "女王頭x大天堂,單植株",
       "price": "180",
@@ -554,7 +546,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkd-m9zd2utupk2a49"
     },
     {
-      "id": "40002409137_127",
+      "id": "40002409137_126",
       "name": "【幸福貓】空氣鳳梨 犀牛 Tillandsia seleriana 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "犀牛/中,單植株",
       "price": "250",
@@ -562,7 +554,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-maarhtnn59of4e"
     },
     {
-      "id": "40002409137_129",
+      "id": "40002409137_128",
       "name": "【幸福貓】空氣鳳梨 犀牛 Tillandsia seleriana 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "犀牛/小,單植株",
       "price": "120",
@@ -570,7 +562,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbka-maarhtnn599s5f"
     },
     {
-      "id": "29986752055_131",
+      "id": "29986752055_130",
       "name": "【幸福貓】空氣鳳梨 克洛卡塔 黃色香花 Tillandsia crocata var. tristis 空鳳",
       "variation": "克洛卡塔＃黃色香花,單植株",
       "price": "220",
@@ -578,7 +570,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk2-m9zh1h656lt2a9"
     },
     {
-      "id": "29983106972_133",
+      "id": "29983106972_131",
       "name": "【幸福貓】空氣鳳梨 琥珀 Tillandsia schiedeana 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "琥珀,單植株",
       "price": "39",
@@ -586,7 +578,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk9-m8h6hvrsrypx79"
     },
     {
-      "id": "29982679588_134",
+      "id": "29982679588_133",
       "name": "【幸福貓】空氣鳳梨 精靈樹 貝利藝x綠精靈 Tillandsia baileyi × ionantha 空鳳",
       "variation": "精靈樹,單植株",
       "price": "100",
@@ -594,12 +586,20 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-m8d223u5p9h53a"
     },
     {
-      "id": "29932675571_137",
+      "id": "29932675571_136",
       "name": "【幸福貓】空氣鳳梨 香檳x銀皇后 Tillandsia chiapensis × 'Silver Queen' 空鳳",
       "variation": "香檳x銀皇后,單植株",
       "price": "240",
       "stock": 2,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkb-m8cyyk3y70fb3c"
+    },
+    {
+      "id": "29880034974_137",
+      "name": "【幸福貓】空氣鳳梨 泰迪熊 Tillandsia aeranthos 'Teddy Bear' 空鳳 附精美花牌",
+      "variation": "上木",
+      "price": "450",
+      "stock": 0,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk9-m7hzjbsbnh6i95"
     },
     {
       "id": "29880034974_138",
@@ -618,39 +618,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk6-m7hzj434yir52d"
     },
     {
-      "id": "29880034974_140",
-      "name": "【幸福貓】空氣鳳梨 泰迪熊 Tillandsia aeranthos 'Teddy Bear' 空鳳 附精美花牌",
-      "variation": "上木",
-      "price": "450",
-      "stock": 0,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk9-m7hzjbsbnh6i95"
-    },
-    {
-      "id": "29832676349_142",
-      "name": "【幸福貓】空氣鳳梨 香檳 Tillandsia chiapensis 空鳳 附精美花牌 陽台散光植物 懶人植物",
-      "variation": "香檳/大,單植株",
-      "price": "290",
-      "stock": 3,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7ra0h-mbeoazrqc6s827"
-    },
-    {
-      "id": "29832676349_143",
-      "name": "【幸福貓】空氣鳳梨 香檳 Tillandsia chiapensis 空鳳 附精美花牌 陽台散光植物 懶人植物",
-      "variation": "香檳/微葉傷,單植株",
-      "price": "170",
-      "stock": 0,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-m8d05e3po9nra0"
-    },
-    {
-      "id": "29832676349_145",
-      "name": "【幸福貓】空氣鳳梨 香檳 Tillandsia chiapensis 空鳳 附精美花牌 陽台散光植物 懶人植物",
-      "variation": "國際香檳/葉傷,單植株",
-      "price": "125",
-      "stock": 2,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbke-maf2jo7q6x1y30"
-    },
-    {
-      "id": "29832676349_148",
+      "id": "29832676349_141",
       "name": "【幸福貓】空氣鳳梨 香檳 Tillandsia chiapensis 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "香檳/小,單植株",
       "price": "150",
@@ -658,7 +626,31 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7ra0m-mbeobg7aaimua6"
     },
     {
-      "id": "29732823662_150",
+      "id": "29832676349_143",
+      "name": "【幸福貓】空氣鳳梨 香檳 Tillandsia chiapensis 空鳳 附精美花牌 陽台散光植物 懶人植物",
+      "variation": "香檳/大,單植株",
+      "price": "290",
+      "stock": 3,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7ra0h-mbeoazrqc6s827"
+    },
+    {
+      "id": "29832676349_144",
+      "name": "【幸福貓】空氣鳳梨 香檳 Tillandsia chiapensis 空鳳 附精美花牌 陽台散光植物 懶人植物",
+      "variation": "香檳/微葉傷,單植株",
+      "price": "170",
+      "stock": 0,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-m8d05e3po9nra0"
+    },
+    {
+      "id": "29832676349_146",
+      "name": "【幸福貓】空氣鳳梨 香檳 Tillandsia chiapensis 空鳳 附精美花牌 陽台散光植物 懶人植物",
+      "variation": "國際香檳/葉傷,單植株",
+      "price": "125",
+      "stock": 2,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbke-maf2jo7q6x1y30"
+    },
+    {
+      "id": "29732823662_148",
       "name": "【幸福貓】空氣鳳梨 松果小精靈 Tillandsia ionantha 'Pinecone' 空鳳 附精美花牌",
       "variation": "松果小精靈/側芽,單植株",
       "price": "79",
@@ -666,7 +658,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk2-m9zclmmab8wid3"
     },
     {
-      "id": "29732823662_151",
+      "id": "29732823662_149",
       "name": "【幸福貓】空氣鳳梨 松果小精靈 Tillandsia ionantha 'Pinecone' 空鳳 附精美花牌",
       "variation": "松果小精靈,單植株",
       "price": "270",
@@ -674,7 +666,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkc-m8e8i2uhkbs09a"
     },
     {
-      "id": "29683105983_153",
+      "id": "29683105983_152",
       "name": "【幸福貓】空氣鳳梨 空可樂 Tillandsia concolor 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "空可樂,單植株",
       "price": "75",
@@ -682,7 +674,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkc-m8h6mhvfphuo4c"
     },
     {
-      "id": "29682659846_156",
+      "id": "29682659846_155",
       "name": "【幸福貓】空氣鳳梨 西雷達x長莖小精靈 ionantha 'Selecta' × ion. van-hyningii",
       "variation": "西雷達x長莖小精靈,單植株",
       "price": "79",
@@ -690,7 +682,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkc-maob76zu2a61d3"
     },
     {
-      "id": "29633625440_158",
+      "id": "29633625440_156",
       "name": "【幸福貓】空氣鳳梨 子彈x小精靈 Tillandsia mitlaensis × ionantha 空鳳",
       "variation": "子蛋x小精靈,單植株",
       "price": "190",
@@ -698,15 +690,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-m8mxjnonnwmff3"
     },
     {
-      "id": "29632827309_160",
-      "name": "【幸福貓】空氣鳳梨 小精靈 9477 Tillandsia ionantha 9477 空鳳 附精美花牌",
-      "variation": "小精靈＃9477-大芽,單植株",
-      "price": "120",
-      "stock": 3,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l8-mvttdn6qpg5j0f"
-    },
-    {
-      "id": "29632827309_162",
+      "id": "29632827309_159",
       "name": "【幸福貓】空氣鳳梨 小精靈 9477 Tillandsia ionantha 9477 空鳳 附精美花牌",
       "variation": "小精靈＃9477-小側芽,單植株",
       "price": "89",
@@ -714,7 +698,15 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820lb-mvttdy168q2ve4"
     },
     {
-      "id": "29582698805_163",
+      "id": "29632827309_161",
+      "name": "【幸福貓】空氣鳳梨 小精靈 9477 Tillandsia ionantha 9477 空鳳 附精美花牌",
+      "variation": "小精靈＃9477-大芽,單植株",
+      "price": "120",
+      "stock": 3,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l8-mvttdn6qpg5j0f"
+    },
+    {
+      "id": "29582698805_162",
       "name": "【幸福貓】空氣鳳梨 阿V小精靈 Tillandsia ionantha 'Variegata' 空鳳 附精美花牌",
       "variation": "阿V小精靈-M,單植株",
       "price": "89",
@@ -722,7 +714,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk3-m8d50533ky7t2a"
     },
     {
-      "id": "29582698805_165",
+      "id": "29582698805_164",
       "name": "【幸福貓】空氣鳳梨 阿V小精靈 Tillandsia ionantha 'Variegata' 空鳳 附精美花牌",
       "variation": "阿V小精靈-L,單植株",
       "price": "170",
@@ -738,7 +730,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk9-m9zi0dz600cy7a"
     },
     {
-      "id": "29534013823_169",
+      "id": "29534013823_168",
       "name": "【幸福貓】空氣鳳梨 球青苔 Tillandsia recurvata 空鳳 附精美花牌 陽台散光植物",
       "variation": "球青苔,單植株",
       "price": "79",
@@ -746,7 +738,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-m8r11dyidthhf4"
     },
     {
-      "id": "29533113128_171",
+      "id": "29533113128_170",
       "name": "【幸福貓】空氣鳳梨 實生 CYC 689 銀冰x德魯伊 chiletensis × ionantha 'Druid'",
       "variation": "CYC 689 銀冰x德魯伊小精靈/單芽,單植株",
       "price": "199",
@@ -762,7 +754,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkd-m8d2x8iloluo0e"
     },
     {
-      "id": "29482682377_175",
+      "id": "29482682377_173",
       "name": "【幸福貓】空氣鳳梨 哈里斯 Tillandsia harrisii 空鳳 附精美花牌 陽台散光植物",
       "variation": "哈里斯,單植株-小",
       "price": "75",
@@ -770,12 +762,20 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-m8d2imx6tswwc6"
     },
     {
-      "id": "29432835177_176",
+      "id": "29432835177_175",
       "name": "【幸福貓】空氣鳳梨 子彈變異 Tillandsia mitlaensis var. tulensis 空鳳 附精美花牌",
       "variation": "子蛋變異,單植株",
       "price": "699",
       "stock": 9,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-m8e7axpie74w28"
+    },
+    {
+      "id": "29382633561_177",
+      "name": "【幸福貓】空氣鳳梨 扁擔西施 Tillandsia bandensis 空鳳 附精美花牌 陽台散光植物 稀有種",
+      "variation": "扁擔西施,單植株",
+      "price": "119",
+      "stock": 3,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk3-mar4jedmmtq139"
     },
     {
       "id": "29382633561_178",
@@ -786,15 +786,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk3-mar4jedmmtq139"
     },
     {
-      "id": "29382633561_179",
-      "name": "【幸福貓】空氣鳳梨 扁擔西施 Tillandsia bandensis 空鳳 附精美花牌 陽台散光植物 稀有種",
-      "variation": "扁擔西施,單植株",
-      "price": "119",
-      "stock": 3,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk3-mar4jedmmtq139"
-    },
-    {
-      "id": "29337237126_181",
+      "id": "29337237126_179",
       "name": "【幸福貓】空氣鳳梨 萊亨巴萊 Tillandsia reichenbachii 空鳳 附精美花牌 陽台散光",
       "variation": "萊亨巴萊,單植株",
       "price": "145",
@@ -802,7 +794,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk1-mar4m45tkut5cf"
     },
     {
-      "id": "29332675646_183",
+      "id": "29332675646_182",
       "name": "【幸福貓】空氣鳳梨 長莖小精靈 Tillandsia ionantha var. van-hyningii 空鳳",
       "variation": "長莖小精靈,單植株",
       "price": "79",
@@ -810,7 +802,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l9-mvwvnfxza22t3b"
     },
     {
-      "id": "29332675646_185",
+      "id": "29332675646_184",
       "name": "【幸福貓】空氣鳳梨 長莖小精靈 Tillandsia ionantha var. van-hyningii 空鳳",
       "variation": "長葉形態長莖小精靈（J),單植株",
       "price": "75",
@@ -818,7 +810,15 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820lh-mm447lxpjtag22"
     },
     {
-      "id": "29332672387_186",
+      "id": "29332672387_185",
+      "name": "【幸福貓】空氣鳳梨 棉花糖 Tillandsia 'Cotton Candy' 空鳳 附精美花牌 陽台散光",
+      "variation": "棉花糖-L,單植株",
+      "price": "130",
+      "stock": 4,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkb-m8czhh3lnbon38"
+    },
+    {
+      "id": "29332672387_187",
       "name": "【幸福貓】空氣鳳梨 棉花糖 Tillandsia 'Cotton Candy' 空鳳 附精美花牌 陽台散光",
       "variation": "棉花糖-側芽,單植株",
       "price": "49",
@@ -826,12 +826,12 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk5-m8emm9gtlr21da"
     },
     {
-      "id": "29332672387_188",
-      "name": "【幸福貓】空氣鳳梨 棉花糖 Tillandsia 'Cotton Candy' 空鳳 附精美花牌 陽台散光",
-      "variation": "棉花糖-L,單植株",
-      "price": "130",
-      "stock": 4,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkb-m8czhh3lnbon38"
+      "id": "29183116156_189",
+      "name": "【幸福貓】空氣鳳梨 實生 CYC 655 不要洗x電捲 'Don Walsh' × streptophylla 空鳳",
+      "variation": "'Don Walsh' x 電捲,單植株",
+      "price": "480",
+      "stock": 9,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l8-mrdz8hhz01s07e"
     },
     {
       "id": "29183116156_190",
@@ -842,15 +842,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l8-mrdz8hhz01s07e"
     },
     {
-      "id": "29183116156_191",
-      "name": "【幸福貓】空氣鳳梨 實生 CYC 655 不要洗x電捲 'Don Walsh' × streptophylla 空鳳",
-      "variation": "'Don Walsh' x 電捲,單植株",
-      "price": "480",
-      "stock": 9,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l8-mrdz8hhz01s07e"
-    },
-    {
-      "id": "29182839508_193",
+      "id": "29182839508_191",
       "name": "【幸福貓】空氣鳳梨 紅小犀牛 Tillandsia pruinosa 空鳳 附精美花牌 陽台散光植物",
       "variation": "紅小犀牛,單植株",
       "price": "145",
@@ -866,7 +858,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-m8emhx5kdyrdb5"
     },
     {
-      "id": "28986957730_196",
+      "id": "28986957730_195",
       "name": "【幸福貓】空氣鳳梨 大男孩 Tillandsia ionantha 'Big Boy' 空鳳 附精美花牌 陽台",
       "variation": "大男孩小精靈/小,單植株",
       "price": "59",
@@ -874,7 +866,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk3-ma9aw1af1llea9"
     },
     {
-      "id": "28982846611_198",
+      "id": "28982846611_197",
       "name": "【幸福貓】空氣鳳梨 高原x女王頭 sphaerocephala × caput-medusae 空鳳 附精美花牌",
       "variation": "高原x女王頭,單植株",
       "price": "600",
@@ -882,7 +874,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkb-m8ebly4w44v472"
     },
     {
-      "id": "28982651102_201",
+      "id": "28982651102_200",
       "name": "【幸福貓】空氣鳳梨 蘿莉 Tillandsia lorentziana 空鳳 附精美花牌 陽台散光植物",
       "variation": "蘿莉,單植株",
       "price": "155",
@@ -890,7 +882,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkb-m8cu0fv7rtls58"
     },
     {
-      "id": "28932655104_203",
+      "id": "28932655104_202",
       "name": "【幸福貓】空氣鳳梨 小狐尾x小精靈 Tillandsia funckiana × ionantha 空鳳",
       "variation": "小狐尾x小精靈,單植株",
       "price": "195",
@@ -898,7 +890,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk6-m8cuak8cj2pxd3"
     },
     {
-      "id": "28886542937_204",
+      "id": "28886542937_203",
       "name": "【幸福貓】空氣鳳梨 實生 鉑金x女王頭 Tillandsia carrilloi × caput-medusae",
       "variation": "5號-實生 鉑金x女王頭,單植株",
       "price": "990",
@@ -906,12 +898,20 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-m9pkuarflc6f66"
     },
     {
-      "id": "28886542937_205",
+      "id": "28886542937_204",
       "name": "【幸福貓】空氣鳳梨 實生 鉑金x女王頭 Tillandsia carrilloi × caput-medusae",
       "variation": "4號-實生 鉑金x女王頭,單植株",
       "price": "1000",
       "stock": 1,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-m9pl18cjzzdyd0"
+    },
+    {
+      "id": "28832668587_205",
+      "name": "【幸福貓】空氣鳳梨 花中花x電捲 Tillandsia 'Curly Slim' 空鳳 附精美花牌 陽台",
+      "variation": "花中花x電捲,單植株",
+      "price": "290",
+      "stock": 3,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-m8hbcergdrnd2c"
     },
     {
       "id": "28832668587_206",
@@ -922,15 +922,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7ra0p-mcx5ej3gwthce5"
     },
     {
-      "id": "28832668587_209",
-      "name": "【幸福貓】空氣鳳梨 花中花x電捲 Tillandsia 'Curly Slim' 空鳳 附精美花牌 陽台",
-      "variation": "花中花x電捲,單植株",
-      "price": "290",
-      "stock": 3,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-m8hbcergdrnd2c"
-    },
-    {
-      "id": "28733120135_210",
+      "id": "28733120135_209",
       "name": "【幸福貓】空氣鳳梨 猴子小精靈 Tillandsia ionantha 'Monkey' 空鳳 附精美花牌",
       "variation": "猴子小精靈/側芽,單植株",
       "price": "35",
@@ -938,15 +930,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l4-mvzmmd575s087e"
     },
     {
-      "id": "28732684525_213",
-      "name": "【幸福貓】空氣鳳梨 變異小精靈 Tillandsia ionantha 空鳳 附精美花牌 陽台散光植物",
-      "variation": "變異小精靈-M,單植株",
-      "price": "39",
-      "stock": 6,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkd-m8h7oqtkpllsaf"
-    },
-    {
-      "id": "28732684525_215",
+      "id": "28732684525_212",
       "name": "【幸福貓】空氣鳳梨 變異小精靈 Tillandsia ionantha 空鳳 附精美花牌 陽台散光植物",
       "variation": "變異小精靈-L,單植株",
       "price": "39",
@@ -954,12 +938,20 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk1-m8h7osozyxdx8b"
     },
     {
-      "id": "28732684525_216",
+      "id": "28732684525_213",
       "name": "【幸福貓】空氣鳳梨 變異小精靈 Tillandsia ionantha 空鳳 附精美花牌 陽台散光植物",
       "variation": "變異小精靈-S,單植株",
       "price": "25",
       "stock": 5,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk1-m8h7ooxvgo80ff"
+    },
+    {
+      "id": "28732684525_216",
+      "name": "【幸福貓】空氣鳳梨 變異小精靈 Tillandsia ionantha 空鳳 附精美花牌 陽台散光植物",
+      "variation": "變異小精靈-M,單植株",
+      "price": "39",
+      "stock": 6,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkd-m8h7oqtkpllsaf"
     },
     {
       "id": "28682686736_218",
@@ -970,7 +962,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-m8d2dg4u64ah33"
     },
     {
-      "id": "28632639413_221",
+      "id": "28632639413_220",
       "name": "【幸福貓】空氣鳳梨 白水晶 Tillandsia diaguitensis 空鳳 附精美花牌 陽台散光植物",
       "variation": "白水晶,單植株",
       "price": "99",
@@ -978,7 +970,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk4-m8ctrd61tg910e"
     },
     {
-      "id": "28630034845_222",
+      "id": "28630034845_221",
       "name": "【幸福貓】空氣鳳梨 空鳳的家 鋁線花架 空鳳底座 鋁線造型 陽台散光 園藝資材 植物擺飾",
       "variation": "小型鋁線（直徑約9公分、附Ｓ勾）",
       "price": "30",
@@ -986,7 +978,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk1-m7hzaq74p48q3d"
     },
     {
-      "id": "28630034845_223",
+      "id": "28630034845_222",
       "name": "【幸福貓】空氣鳳梨 空鳳的家 鋁線花架 空鳳底座 鋁線造型 陽台散光 園藝資材 植物擺飾",
       "variation": "大型鋁線（直徑約15公分、附Ｓ勾）",
       "price": "50",
@@ -994,7 +986,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-m7hzczorkbqp52"
     },
     {
-      "id": "28630034845_224",
+      "id": "28630034845_223",
       "name": "【幸福貓】空氣鳳梨 空鳳的家 鋁線花架 空鳳底座 鋁線造型 陽台散光 園藝資材 植物擺飾",
       "variation": "木頭底座",
       "price": "80",
@@ -1002,7 +994,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk9-m7hzd4r21c5606"
     },
     {
-      "id": "28587001685_226",
+      "id": "28587001685_225",
       "name": "【幸福貓】空氣鳳梨 阿朱伊 Tillandsia araujei 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "阿朱伊,單植株",
       "price": "100",
@@ -1010,7 +1002,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-maauf5m82lp2bd"
     },
     {
-      "id": "28543161253_227",
+      "id": "28543161253_226",
       "name": "【幸福貓】空氣鳳梨 國際 大型華美路拉 Tillandsia ionantha 'Huamelula' Giant",
       "variation": "國際 大型華美路拉,單植株",
       "price": "110",
@@ -1026,7 +1018,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-m95ml0pd501x00"
     },
     {
-      "id": "28482850384_232",
+      "id": "28482850384_230",
       "name": "【幸福貓】空氣鳳梨 卡比他他 橘 Tillandsia capitata 'Orange' 空鳳 附精美花牌",
       "variation": "卡比他他 橘,單植株",
       "price": "195",
@@ -1034,7 +1026,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk5-m8eab35qsvdz79"
     },
     {
-      "id": "28133116234_234",
+      "id": "28133116234_233",
       "name": "【幸福貓】空氣鳳梨 國際 米妮小精靈 Tillandsia ionantha 'Mini Mouse' 空鳳 附精美花牌",
       "variation": "米妮小精靈-大芽,單植株",
       "price": "89",
@@ -1042,7 +1034,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l6-mwmc3wzot4hz38"
     },
     {
-      "id": "28033111233_235",
+      "id": "28033111233_234",
       "name": "【幸福貓】空氣鳳梨 三色月光 Tillandsia moonlight 空鳳 附精美花牌 陽台散光植物",
       "variation": "三色月光,單植株",
       "price": "35",
@@ -1050,12 +1042,20 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbke-m8h5oat57znd42"
     },
     {
-      "id": "28033106560_238",
+      "id": "28033106560_236",
       "name": "【幸福貓】空氣鳳梨 墨西哥小精靈 Tillandsia ionantha 'Mexicana' 空鳳 附精美花牌",
       "variation": "墨西哥小精靈,單植株",
       "price": "39",
       "stock": 5,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk5-m8h6ew14hejr39"
+    },
+    {
+      "id": "28032692665_238",
+      "name": "【幸福貓】空氣鳳梨 龍小精靈 Tillandsia ionantha 'Ron' 空鳳 附精美花牌 陽台散光",
+      "variation": "龍小精靈-S,單植株",
+      "price": "50",
+      "stock": 2,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztn-mhwz29tagzyb2c"
     },
     {
       "id": "28032692665_240",
@@ -1066,23 +1066,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztn-mhwz3l7n708yf5"
     },
     {
-      "id": "28032692665_242",
-      "name": "【幸福貓】空氣鳳梨 龍小精靈 Tillandsia ionantha 'Ron' 空鳳 附精美花牌 陽台散光",
-      "variation": "龍小精靈-S,單植株",
-      "price": "50",
-      "stock": 2,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztn-mhwz29tagzyb2c"
-    },
-    {
       "id": "27983114987_243",
-      "name": "【幸福貓】空氣鳳梨 愛情結 Tillandsia 'Love Knot' 空鳳 附精美花牌 陽台散光植物",
-      "variation": "愛情結大肥芽,單植株",
-      "price": "270",
-      "stock": 0,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk2-ma7t2j5pvho850"
-    },
-    {
-      "id": "27983114987_245",
       "name": "【幸福貓】空氣鳳梨 愛情結 Tillandsia 'Love Knot' 空鳳 附精美花牌 陽台散光植物",
       "variation": "愛情結小側芽,單植株",
       "price": "180",
@@ -1090,12 +1074,20 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820le-mw2ltunmy51r2a"
     },
     {
-      "id": "27983114987_247",
+      "id": "27983114987_245",
       "name": "【幸福貓】空氣鳳梨 愛情結 Tillandsia 'Love Knot' 空鳳 附精美花牌 陽台散光植物",
       "variation": "特價愛情結（葉傷）,單植株",
       "price": "260",
       "stock": 0,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkb-m8hb70diue617e"
+    },
+    {
+      "id": "27983114987_247",
+      "name": "【幸福貓】空氣鳳梨 愛情結 Tillandsia 'Love Knot' 空鳳 附精美花牌 陽台散光植物",
+      "variation": "愛情結大肥芽,單植株",
+      "price": "270",
+      "stock": 0,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk2-ma7t2j5pvho850"
     },
     {
       "id": "27935387626_249",
@@ -1106,7 +1098,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-m95mv8vucqnbf1"
     },
     {
-      "id": "27933101547_251",
+      "id": "27933101547_250",
       "name": "【幸福貓】空氣鳳梨 半紅小精靈 Tillandsia ionantha 空鳳 附精美花牌",
       "variation": "半紅小精靈,單植株",
       "price": "75",
@@ -1122,7 +1114,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-m8h59u299qpx61"
     },
     {
-      "id": "27883107200_255",
+      "id": "27883107200_254",
       "name": "【幸福貓】空氣鳳梨 小精靈x紅女王頭 Tillandsia ionantha × paucifolia",
       "variation": "小精靈x紅女王頭,單植株",
       "price": "69",
@@ -1130,15 +1122,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-m8h5vzi4b9nk38"
     },
     {
-      "id": "27882838055_258",
-      "name": "【幸福貓】空氣鳳梨 柳葉x飛牛蒂納 Tillandsia balbisiana × velutina 空鳳",
-      "variation": "柳葉x飛牛蒂納-S,單植株",
-      "price": "99",
-      "stock": 1,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk1-m8gikgk7xgl567"
-    },
-    {
-      "id": "27882838055_260",
+      "id": "27882838055_257",
       "name": "【幸福貓】空氣鳳梨 柳葉x飛牛蒂納 Tillandsia balbisiana × velutina 空鳳",
       "variation": "柳葉x飛牛蒂納-L,單植株",
       "price": "240",
@@ -1146,7 +1130,15 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk3-m8e9lwcxslbb5c"
     },
     {
-      "id": "27832651926_262",
+      "id": "27882838055_259",
+      "name": "【幸福貓】空氣鳳梨 柳葉x飛牛蒂納 Tillandsia balbisiana × velutina 空鳳",
+      "variation": "柳葉x飛牛蒂納-S,單植株",
+      "price": "99",
+      "stock": 1,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk1-m8gikgk7xgl567"
+    },
+    {
+      "id": "27832651926_260",
       "name": "【幸福貓】空氣鳳梨 長莖小精靈x巨型章魚 ionantha var. van-hyningii × bulbosa",
       "variation": "章魚x巨型長莖小精靈,單植株",
       "price": "588",
@@ -1154,7 +1146,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-m8cumidd2oftbd"
     },
     {
-      "id": "27782694729_264",
+      "id": "27782694729_263",
       "name": "【幸福貓】空氣鳳梨 羅西塔小精靈 Tillandsia ionantha 'Rosita' 空鳳 附精美花牌",
       "variation": "羅西塔小精靈,單植株",
       "price": "180",
@@ -1162,7 +1154,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l5-mwrxenea6qyo75"
     },
     {
-      "id": "27732643376_266",
+      "id": "27732643376_264",
       "name": "【幸福貓】空氣鳳梨 河豚 Tillandsia ehlersiana 空鳳 附精美花牌 陽台散光植物 壺型",
       "variation": "河豚,單植株/單芽",
       "price": "59",
@@ -1170,7 +1162,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-ma80idknd8k2e4"
     },
     {
-      "id": "27682648560_267",
+      "id": "27682648560_266",
       "name": "【幸福貓】空氣鳳梨 日本第一 Tillandsia neglecta 空鳳 附精美花牌 陽台散光",
       "variation": "日本第一,單植株",
       "price": "99",
@@ -1178,7 +1170,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbke-m8cvbcxa05dl38"
     },
     {
-      "id": "27632681092_270",
+      "id": "27632681092_269",
       "name": "【幸福貓】空氣鳳梨 象牙玉墜子 Tillandsia paucifolia 空鳳 附精美花牌 陽台散光植物",
       "variation": "象牙玉墜子,單植株",
       "price": "75",
@@ -1186,15 +1178,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbke-m8d1pk52nzg910"
     },
     {
-      "id": "27583104294_272",
-      "name": "【幸福貓】空氣鳳梨 斑馬小精靈 Tillandsia ionantha 'Zebra' 空鳳 附精美花牌 陽台散光",
-      "variation": "斑馬小精靈-小小芽,單植株",
-      "price": "49",
-      "stock": 4,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-maxkzejifavqd7"
-    },
-    {
-      "id": "27583104294_274",
+      "id": "27583104294_271",
       "name": "【幸福貓】空氣鳳梨 斑馬小精靈 Tillandsia ionantha 'Zebra' 空鳳 附精美花牌 陽台散光",
       "variation": "斑馬小精靈-大,單植株",
       "price": "150",
@@ -1202,7 +1186,15 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkb-mar50nltjjaub5"
     },
     {
-      "id": "27533107007_276",
+      "id": "27583104294_273",
+      "name": "【幸福貓】空氣鳳梨 斑馬小精靈 Tillandsia ionantha 'Zebra' 空鳳 附精美花牌 陽台散光",
+      "variation": "斑馬小精靈-小小芽,單植株",
+      "price": "49",
+      "stock": 4,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-maxkzejifavqd7"
+    },
+    {
+      "id": "27533107007_274",
       "name": "【幸福貓】空氣鳳梨 貝利藝 Tillandsia baileyi 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "貝利藝,單植株",
       "price": "29",
@@ -1210,7 +1202,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-m8h6g2i8ac4n56"
     },
     {
-      "id": "27532689010_278",
+      "id": "27532689010_277",
       "name": "【幸福貓】空氣鳳梨 雨林 相撲小精靈 Tillandsia ionantha 'Sumo' 空鳳 附精美花牌",
       "variation": "相撲小精靈,單植株",
       "price": "89",
@@ -1218,7 +1210,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l7-mtkho0q5h6h360"
     },
     {
-      "id": "27532669109_280",
+      "id": "27532669109_279",
       "name": "【幸福貓】空氣鳳梨 噴泉x多明尼加 Tillandsia exserta × domingensis 空鳳",
       "variation": "噴泉x多明尼加,單植株",
       "price": "195",
@@ -1226,7 +1218,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbke-m8d29xsd3oiv8a"
     },
     {
-      "id": "27487128728_282",
+      "id": "27487128728_280",
       "name": "【幸福貓】空氣鳳梨 噴泉x哈里斯 Tillandsia exserta × harrisii 空鳳 附精美花牌",
       "variation": "噴泉x哈里斯-側芽,單植株",
       "price": "480",
@@ -1234,7 +1226,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-mar5a13pnluge6"
     },
     {
-      "id": "27443156701_283",
+      "id": "27443156701_282",
       "name": "【幸福貓】空氣鳳梨 藍天使 多國花 Tillandsia stricta 'Blue Angel' 空鳳 附精美花牌",
       "variation": "藍天使 多國花,單植株",
       "price": "280",
@@ -1242,7 +1234,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztg-mg0e2jths749fe"
     },
     {
-      "id": "27433116082_286",
+      "id": "27433116082_285",
       "name": "【幸福貓】空氣鳳梨 實生 CYC 672 電捲xRR streptophylla × 'Regal Rene'",
       "variation": "實生 CYC 672 電捲x RR-M,單植株",
       "price": "420",
@@ -1250,12 +1242,20 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820lf-mrdzkx3qhse8a4"
     },
     {
-      "id": "27433116082_288",
+      "id": "27433116082_287",
       "name": "【幸福貓】空氣鳳梨 實生 CYC 672 電捲xRR streptophylla × 'Regal Rene'",
       "variation": "實生 CYC 672 電捲x RR-S,單植株",
       "price": "320",
       "stock": 7,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-m8h8fgj1d9xh7b"
+    },
+    {
+      "id": "27432692325_288",
+      "name": "【幸福貓】空氣鳳梨 雞毛毯子 厄瓜多 Tillandsia tectorum 'Ecuador' 空鳳 附精美花牌",
+      "variation": "葉傷 雞毛毯子（大）,單植株",
+      "price": "240",
+      "stock": 0,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l5-mk3m8caoyt51d7"
     },
     {
       "id": "27432692325_290",
@@ -1266,15 +1266,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820lc-mu09xrv8cvt332"
     },
     {
-      "id": "27432692325_292",
-      "name": "【幸福貓】空氣鳳梨 雞毛毯子 厄瓜多 Tillandsia tectorum 'Ecuador' 空鳳 附精美花牌",
-      "variation": "葉傷 雞毛毯子（大）,單植株",
-      "price": "240",
-      "stock": 0,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l5-mk3m8caoyt51d7"
-    },
-    {
-      "id": "27383117962_293",
+      "id": "27383117962_292",
       "name": "【幸福貓】空氣鳳梨 艾瑞克 肥芽 Tillandsia 'Eric Knobloch' 空鳳 附精美花牌 陽台",
       "variation": "艾瑞克肥芽,單植株",
       "price": "270",
@@ -1282,7 +1274,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-m8hb2anh7nnp34"
     },
     {
-      "id": "27343152233_296",
+      "id": "27343152233_295",
       "name": "【幸福貓】空氣鳳梨 紅小犀牛x飛牛蹄那 Tillandsia pruinosa × velutina 空鳳",
       "variation": "紅小犀牛x飛牛蹄那,單植株",
       "price": "90",
@@ -1290,12 +1282,20 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztc-mg0ejvmhua6g50"
     },
     {
-      "id": "27282663667_297",
+      "id": "27282663667_296",
       "name": "【幸福貓】空氣鳳梨 噴泉x電捲 Tillandsia exserta × streptophylla 空鳳",
       "variation": "噴泉ｘ電捲,單植株",
       "price": "480",
       "stock": 9,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820lb-mvoazgtl4wsnaf"
+    },
+    {
+      "id": "27233109673_298",
+      "name": "【幸福貓】空氣鳳梨 實生 電捲 Tillandsia streptophylla 空鳳 附精美花牌 陽台散光",
+      "variation": "實生 貝里斯電捲,單植株",
+      "price": "265",
+      "stock": 5,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l6-mtkhxlayyo03e4"
     },
     {
       "id": "27233109673_300",
@@ -1314,15 +1314,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820ld-mtkhsxsrnwnb0d"
     },
     {
-      "id": "27233109673_304",
-      "name": "【幸福貓】空氣鳳梨 實生 電捲 Tillandsia streptophylla 空鳳 附精美花牌 陽台散光",
-      "variation": "實生 貝里斯電捲,單植株",
-      "price": "265",
-      "stock": 5,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l6-mtkhxlayyo03e4"
-    },
-    {
-      "id": "27186745951_306",
+      "id": "27186745951_305",
       "name": "【幸福貓】空氣鳳梨 捲葉小精靈 Tillandsia ionantha 'Curly' 空鳳 附精美花牌 陽台散光",
       "variation": "捲葉小精靈/側芽,單植株",
       "price": "29",
@@ -1330,7 +1322,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-m9zbkfsrihg2b5"
     },
     {
-      "id": "27186745951_307",
+      "id": "27186745951_306",
       "name": "【幸福貓】空氣鳳梨 捲葉小精靈 Tillandsia ionantha 'Curly' 空鳳 附精美花牌 陽台散光",
       "variation": "捲葉小精靈,單植株",
       "price": "59",
@@ -1338,7 +1330,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-m9zben2gxbl27e"
     },
     {
-      "id": "27183099131_310",
+      "id": "27183099131_308",
       "name": "【幸福貓】空氣鳳梨 尤利庫拉塔/刺蝟 Tillandsia utriculata 空鳳 附精美花牌 稀有原生種",
       "variation": "刺蝟,單植株",
       "price": "49",
@@ -1346,7 +1338,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk1-m8h4oqkwohvpc5"
     },
     {
-      "id": "27182841899_312",
+      "id": "27182841899_311",
       "name": "【幸福貓】空氣鳳梨 噴泉x(香檳x飛牛蒂納) exserta ×(chiapensis × velutina)",
       "variation": "噴泉x(香檳x飛牛蒂納),單植株",
       "price": "480",
@@ -1354,7 +1346,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkc-m8ebq810y9mh69"
     },
     {
-      "id": "27182684348_313",
+      "id": "27182684348_312",
       "name": "【幸福貓】空氣鳳梨 鞭炮小精靈 Tillandsia ionantha 'Firecracker' 空鳳 附精美花牌",
       "variation": "鞭炮小精靈-S,單植株",
       "price": "89",
@@ -1362,7 +1354,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztf-mhwz5q0qm5mw54"
     },
     {
-      "id": "27182684348_315",
+      "id": "27182684348_314",
       "name": "【幸福貓】空氣鳳梨 鞭炮小精靈 Tillandsia ionantha 'Firecracker' 空鳳 附精美花牌",
       "variation": "鞭炮小精靈-L,單植株",
       "price": "200",
@@ -1370,7 +1362,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkd-m8d3wx4ftf2d12"
     },
     {
-      "id": "27088028600_317",
+      "id": "27088028600_316",
       "name": "【幸福貓】空氣鳳梨 小精靈卡拉史特 Tillandsia ionantha 'Cluster' 空鳳 附精美花牌",
       "variation": "小精靈卡拉史特,單植株",
       "price": "75",
@@ -1378,7 +1370,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7ra0t-mbg1i006t45lcc"
     },
     {
-      "id": "27037133558_319",
+      "id": "27037133558_318",
       "name": "【幸福貓】空氣鳳梨 阿海力Jx紅小犀牛 Tillandsia arhiza-juliae × pruinosa 空鳳",
       "variation": "阿海力J x紅小犀牛,單植株",
       "price": "89",
@@ -1386,15 +1378,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-mar5e3wktvna8a"
     },
     {
-      "id": "27033630792_321",
-      "name": "【幸福貓】空氣鳳梨 蜜桃小精靈 Tillandsia ionantha 'Peach' 空鳳 附精美花牌 陽台散光",
-      "variation": "白花蜜桃小精靈,單植株",
-      "price": "90",
-      "stock": 5,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l8-mtkhk3d6atxd03"
-    },
-    {
-      "id": "27033630792_323",
+      "id": "27033630792_320",
       "name": "【幸福貓】空氣鳳梨 蜜桃小精靈 Tillandsia ionantha 'Peach' 空鳳 附精美花牌 陽台散光",
       "variation": "紫花蜜桃小精靈,單植株",
       "price": "120",
@@ -1402,7 +1386,15 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztf-mjezl8yt36di74"
     },
     {
-      "id": "27032649050_326",
+      "id": "27033630792_322",
+      "name": "【幸福貓】空氣鳳梨 蜜桃小精靈 Tillandsia ionantha 'Peach' 空鳳 附精美花牌 陽台散光",
+      "variation": "白花蜜桃小精靈,單植株",
+      "price": "90",
+      "stock": 5,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l8-mtkhk3d6atxd03"
+    },
+    {
+      "id": "27032649050_325",
       "name": "【幸福貓】空氣鳳梨 長莖紅寶石 Tillandsia andreana x funckiana 空鳳",
       "variation": "長莖紅寶石,單植株",
       "price": "99",
@@ -1418,12 +1410,20 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk4-m8my2w4cd6ytc0"
     },
     {
-      "id": "26982850136_329",
+      "id": "26982850136_328",
       "name": "【幸福貓】空氣鳳梨 花中花 Tillandsia intermedia 空鳳 附精美花牌 陽台散光植物 壺型",
       "variation": "花中花,單植株",
       "price": "75",
       "stock": 4,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-m8ea10cxsks926"
+    },
+    {
+      "id": "26933116473_330",
+      "name": "【幸福貓】空氣鳳梨 超激掉牌小精靈 輕微葉傷 10顆一組 Tillandsia ionantha 空鳳",
+      "variation": "不知名小精靈-20顆,單植株",
+      "price": "450",
+      "stock": 4,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk5-m8h9ansfm1l16a"
     },
     {
       "id": "26933116473_331",
@@ -1434,14 +1434,6 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbka-m8h99phzsi3k6a"
     },
     {
-      "id": "26933116473_332",
-      "name": "【幸福貓】空氣鳳梨 超激掉牌小精靈 輕微葉傷 10顆一組 Tillandsia ionantha 空鳳",
-      "variation": "不知名小精靈-20顆,單植株",
-      "price": "450",
-      "stock": 4,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk5-m8h9ansfm1l16a"
-    },
-    {
       "id": "26882678332_333",
       "name": "【幸福貓】空氣鳳梨 貝可利 Tillandsia brachycaulos 空鳳 附精美花牌 陽台散光植物",
       "variation": "貝可利,單植株",
@@ -1450,7 +1442,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk3-m8d131yaa08019"
     },
     {
-      "id": "26783125502_336",
+      "id": "26783125502_335",
       "name": "【幸福貓】空氣鳳梨 花魁多國花 Tillandsia stricta big flower 空鳳 附精美花牌 陽台散光",
       "variation": "花魁多國花,單植株",
       "price": "240",
@@ -1458,7 +1450,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkc-m8hbpw4s3mh101"
     },
     {
-      "id": "26782686015_338",
+      "id": "26782686015_337",
       "name": "【幸福貓】空氣鳳梨 米瑪變異 Tillandsia mima var. chilitensis 空鳳 附精美花牌",
       "variation": "米瑪變異,單植株",
       "price": "75",
@@ -1466,7 +1458,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-m8d1tuwu6drt0a"
     },
     {
-      "id": "26732841715_339",
+      "id": "26732841715_338",
       "name": "【幸福貓】空氣鳳梨 阿比達x電捲 Tillandsia abdita × streptophylla 空鳳 附精美花牌",
       "variation": "阿比達x電捲-肥芽,單植株",
       "price": "600",
@@ -1474,15 +1466,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk3-mar53yhpkfsp5c"
     },
     {
-      "id": "26732699396_341",
-      "name": "【幸福貓】空氣鳳梨 電捲 Tillandsia streptophylla 空鳳 附精美花牌 陽台散光植物 捲葉",
-      "variation": "電捲-小,單植株",
-      "price": "280",
-      "stock": 5,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-m8d5dt7hgkl55b"
-    },
-    {
-      "id": "26732699396_345",
+      "id": "26732699396_340",
       "name": "【幸福貓】空氣鳳梨 電捲 Tillandsia streptophylla 空鳳 附精美花牌 陽台散光植物 捲葉",
       "variation": "電捲-中,單植株",
       "price": "380",
@@ -1490,7 +1474,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk9-m8d5dc06lfsp6d"
     },
     {
-      "id": "26732699396_346",
+      "id": "26732699396_341",
       "name": "【幸福貓】空氣鳳梨 電捲 Tillandsia streptophylla 空鳳 附精美花牌 陽台散光植物 捲葉",
       "variation": "電捲-側芽,單植株",
       "price": "120",
@@ -1498,7 +1482,15 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkd-m8elyzptjr8g26"
     },
     {
-      "id": "26683111613_348",
+      "id": "26732699396_342",
+      "name": "【幸福貓】空氣鳳梨 電捲 Tillandsia streptophylla 空鳳 附精美花牌 陽台散光植物 捲葉",
+      "variation": "電捲-小,單植株",
+      "price": "280",
+      "stock": 5,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-m8d5dt7hgkl55b"
+    },
+    {
+      "id": "26683111613_347",
       "name": "【幸福貓】空氣鳳梨 琥珀x小精靈v多國 schiedeana × ionantha var. stricta 空鳳",
       "variation": "琥珀x小精靈v多國,單植株",
       "price": "100",
@@ -1506,7 +1498,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk9-m8h5npb0ouef6a"
     },
     {
-      "id": "26683106118_350",
+      "id": "26683106118_348",
       "name": "【幸福貓】空氣鳳梨 白毛毛 Tillandsia tectorum 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "白毛毛,單植株",
       "price": "75",
@@ -1514,7 +1506,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkb-m8h4fw9mhrpha3"
     },
     {
-      "id": "26683101523_352",
+      "id": "26683101523_350",
       "name": "【幸福貓】空氣鳳梨 貝姬 Tillandsia bergeri 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "貝姬,單植株",
       "price": "75",
@@ -1530,15 +1522,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk1-m8d1a2wo3yzr19"
     },
     {
-      "id": "26682674049_356",
-      "name": "【幸福貓】空氣鳳梨 噴泉x福果小精靈 Tillandsia exserta × ionantha 'Fuego'",
-      "variation": "噴泉x福果小精靈-側芽,單植株",
-      "price": "240",
-      "stock": 10,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk6-m8d0ngthffkw68"
-    },
-    {
-      "id": "26682674049_358",
+      "id": "26682674049_355",
       "name": "【幸福貓】空氣鳳梨 噴泉x福果小精靈 Tillandsia exserta × ionantha 'Fuego'",
       "variation": "噴泉x福果小精靈-實生苗,單植株",
       "price": "195",
@@ -1546,7 +1530,15 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk6-m8e9727jhvll65"
     },
     {
-      "id": "26636757012_359",
+      "id": "26682674049_357",
+      "name": "【幸福貓】空氣鳳梨 噴泉x福果小精靈 Tillandsia exserta × ionantha 'Fuego'",
+      "variation": "噴泉x福果小精靈-側芽,單植株",
+      "price": "240",
+      "stock": 10,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk6-m8d0ngthffkw68"
+    },
+    {
+      "id": "26636757012_358",
       "name": "【幸福貓】空氣鳳梨 牛角 Tillandsia myosura 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "牛角,單植株",
       "price": "220",
@@ -1554,7 +1546,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbka-m9zh4sk2h4nm26"
     },
     {
-      "id": "26632698630_361",
+      "id": "26632698630_359",
       "name": "【幸福貓】空氣鳳梨 花生米小精靈 Tillandsia ionantha 'Peanut' 空鳳 附精美花牌",
       "variation": "花生米小精靈,單植株",
       "price": "110",
@@ -1562,7 +1554,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk4-m8d4v3gnfxxh09"
     },
     {
-      "id": "26632692980_363",
+      "id": "26632692980_362",
       "name": "【幸福貓】空氣鳳梨 國際 星小精靈 Tillandsia ionantha 'Star' 空鳳 附精美花牌 陽台",
       "variation": "星小精靈,單植株",
       "price": "99",
@@ -1570,7 +1562,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk1-m8d3n1cog140c7"
     },
     {
-      "id": "26493152711_365",
+      "id": "26493152711_363",
       "name": "【幸福貓】空氣鳳梨 卡麥啦 Tillandsia comarapaensis 空鳳 附精美花牌 陽台散光植物 稀有原生種",
       "variation": "卡麥啦,單植株",
       "price": "200",
@@ -1578,7 +1570,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztd-mg0dwcx5i7m799"
     },
     {
-      "id": "26334025452_366",
+      "id": "26334025452_365",
       "name": "【幸福貓】空氣鳳梨 麥克布里德納x粗糠 Tillandsia macbrideana × paleacea 空鳳",
       "variation": "麥克布里德納x粗糠,單植株(含樹塊)",
       "price": "315",
@@ -1586,7 +1578,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk3-m8r1go3nbeg63d"
     },
     {
-      "id": "26293152799_368",
+      "id": "26293152799_366",
       "name": "【幸福貓】空氣鳳梨 琥珀x河豚 Tillandsia schiedeana × ehlersiana 空鳳 附精美花牌",
       "variation": "琥珀x河豚,單植株",
       "price": "200",
@@ -1594,7 +1586,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztd-mg0eh0l9c6bu0e"
     },
     {
-      "id": "26280045639_369",
+      "id": "26280045639_368",
       "name": "【幸福貓】空氣鳳梨 藍花松蘿 Tillandsia mallemontii 空鳳 附精美花牌",
       "variation": "藍花松蘿",
       "price": "149",
@@ -1610,7 +1602,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk4-m8r17awarv8mb5"
     },
     {
-      "id": "26133619579_372",
+      "id": "26133619579_371",
       "name": "【幸福貓】空氣鳳梨 萬家 Tillandsia 'Wanga' 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "萬家,單植株",
       "price": "180",
@@ -1618,7 +1610,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk6-m8mxv01k2wjd4a"
     },
     {
-      "id": "26133111650_374",
+      "id": "26133111650_373",
       "name": "【幸福貓】空氣鳳梨 旋風木柄鳳x小狐尾 Tillandsia flexuosa × funckiana 空鳳",
       "variation": "旋風木柄鳳x小狐尾,單植株",
       "price": "75",
@@ -1626,7 +1618,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk7-m8h5sikp63k56d"
     },
     {
-      "id": "26036807420_375",
+      "id": "26036807420_374",
       "name": "【幸福貓】空氣鳳梨 銀冰 Tillandsia chiletensis 空鳳 附精美花牌 陽台散光植物",
       "variation": "銀冰側芽(不挑株）,單植株",
       "price": "220",
@@ -1634,7 +1626,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkd-m9zj6pkcev3ae4"
     },
     {
-      "id": "26032709423_377",
+      "id": "26032709423_378",
       "name": "【幸福貓】空氣鳳梨 醬爆小精靈 ionantha var. van-hyningii 'Jumbo' 空鳳 附精美花牌",
       "variation": "醬爆小精靈-S,單植株",
       "price": "49",
@@ -1642,7 +1634,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztc-miy1tm4yafpif4"
     },
     {
-      "id": "26032709423_378",
+      "id": "26032709423_379",
       "name": "【幸福貓】空氣鳳梨 醬爆小精靈 ionantha var. van-hyningii 'Jumbo' 空鳳 附精美花牌",
       "variation": "醬爆小精靈-M,單植株",
       "price": "170",
@@ -1650,7 +1642,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820li-mvskgpn0q9s2ec"
     },
     {
-      "id": "25895351397_381",
+      "id": "25895351397_380",
       "name": "【幸福貓】空氣鳳梨 牙籤 Tillandsia minutiflora 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "牙籤/單頭,單植株",
       "price": "190",
@@ -1658,7 +1650,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk6-maaqe29htfv6d7"
     },
     {
-      "id": "25743840569_382",
+      "id": "25743840569_381",
       "name": "【幸福貓】空氣鳳梨 貝可利x噴泉 Tillandsia brachycaulos × exserta 空鳳",
       "variation": "貝可利x噴泉,單植株",
       "price": "120",
@@ -1682,7 +1674,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbke-m8d49kfdjbcp41"
     },
     {
-      "id": "25593772379_389",
+      "id": "25593772379_387",
       "name": "【幸福貓】空氣鳳梨 白星 Tillandsia 'White Star' 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "白星,單植株",
       "price": "145",
@@ -1698,7 +1690,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81zto-mg0et0hstw5q6d"
     },
     {
-      "id": "25543940108_393",
+      "id": "25543940108_391",
       "name": "【幸福貓】空氣鳳梨 菲律賓 龍精靈 Tillandsia ionantha 'Ron' 空鳳 附精美花牌 陽台",
       "variation": "菲律賓 龍精靈,單植株",
       "price": "75",
@@ -1706,7 +1698,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk6-m8hafyg02mx102"
     },
     {
-      "id": "25397545933_394",
+      "id": "25397545933_393",
       "name": "【幸福貓】空氣鳳梨 卡地可樂x紫衣 Tillandsia cacticola × purpurea 空鳳 附精美花牌",
       "variation": "卡地可樂x紫衣,單植株",
       "price": "240",
@@ -1714,7 +1706,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-81ztj-mg0devwwp72hd7"
     },
     {
-      "id": "25345356468_396",
+      "id": "25345356468_395",
       "name": "【幸福貓】空氣鳳梨 正 電捲x花中花 Tillandsia streptophylla × intermedia 空鳳",
       "variation": "正 電捲x花中花,單植株",
       "price": "600",
@@ -1722,7 +1714,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l9-mkdkv17jhyir7a"
     },
     {
-      "id": "25194743657_399",
+      "id": "25194743657_397",
       "name": "【幸福貓】空氣鳳梨 花電 G毛毯子 葉傷 組合包 'Curly Slim' + tectorum 空鳳",
       "variation": "花電(S)＋G毛毯子(葉傷),單植株",
       "price": "350",
@@ -1738,7 +1730,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-mar4ekvckwhiff"
     },
     {
-      "id": "24993835522_402",
+      "id": "24993835522_401",
       "name": "【幸福貓】空氣鳳梨 小精靈x艾瑞克 Tillandsia ionantha × 'Eric Knobloch' 空鳳",
       "variation": "小精靈x艾瑞克-M,單植株",
       "price": "239",
@@ -1746,7 +1738,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk6-m8e8qyvx856h71"
     },
     {
-      "id": "24993835522_404",
+      "id": "24993835522_403",
       "name": "【幸福貓】空氣鳳梨 小精靈x艾瑞克 Tillandsia ionantha × 'Eric Knobloch' 空鳳",
       "variation": "小精靈x艾瑞克-S,單植株",
       "price": "154",
@@ -1756,29 +1748,21 @@
     {
       "id": "24893781072_406",
       "name": "【幸福貓】空氣鳳梨 白花紫水晶 Tillandsia tenuifolia 空鳳 附精美花牌 陽台散光",
-      "variation": "白花紫水晶-小,單植株",
-      "price": "75",
-      "stock": 3,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk2-mawlpoun27rq36"
-    },
-    {
-      "id": "24893781072_409",
-      "name": "【幸福貓】空氣鳳梨 白花紫水晶 Tillandsia tenuifolia 空鳳 附精美花牌 陽台散光",
       "variation": "白花紫水晶-大,單植株",
       "price": "145",
       "stock": 0,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk2-m8d1vl672fvrb2"
     },
     {
-      "id": "24843940415_411",
-      "name": "【幸福貓】空氣鳳梨 雨林 TY Tillandsia 'Ty' 空鳳 附精美花牌 陽台散光植物 懶人植物",
-      "variation": "雨林 ＴＹ-肥芽,單植株",
-      "price": "550",
-      "stock": 0,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk4-m8hbhxb7tvsp8b"
+      "id": "24893781072_407",
+      "name": "【幸福貓】空氣鳳梨 白花紫水晶 Tillandsia tenuifolia 空鳳 附精美花牌 陽台散光",
+      "variation": "白花紫水晶-小,單植株",
+      "price": "75",
+      "stock": 3,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk2-mawlpoun27rq36"
     },
     {
-      "id": "24843940415_413",
+      "id": "24843940415_410",
       "name": "【幸福貓】空氣鳳梨 雨林 TY Tillandsia 'Ty' 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "雨林 ＴＹ-實生苗,單植株",
       "price": "550",
@@ -1786,12 +1770,28 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbka-m8hbhyga5sft78"
     },
     {
-      "id": "24793773279_415",
+      "id": "24843940415_412",
+      "name": "【幸福貓】空氣鳳梨 雨林 TY Tillandsia 'Ty' 空鳳 附精美花牌 陽台散光植物 懶人植物",
+      "variation": "雨林 ＴＹ-肥芽,單植株",
+      "price": "550",
+      "stock": 0,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk4-m8hbhxb7tvsp8b"
+    },
+    {
+      "id": "24793773279_414",
       "name": "【幸福貓】空氣鳳梨 國際 Maxima小精靈 Tillandsia ionantha 'Maxima' 空鳳 附精美花牌",
       "variation": "maxima小精靈,單植株",
       "price": "150",
       "stock": 5,
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk0-m8d4dt79yu1se4"
+    },
+    {
+      "id": "24643925717_415",
+      "name": "【幸福貓】空氣鳳梨 宏都拉斯 Tillandsia hondurensis 空鳳 附精美花牌 陽台散光植物",
+      "variation": "宏都拉斯-L,單植株",
+      "price": "800",
+      "stock": 0,
+      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbka-m8h9pmnn1pt371"
     },
     {
       "id": "24643925717_417",
@@ -1802,14 +1802,6 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbka-m8h9po0r1u0p69"
     },
     {
-      "id": "24643925717_419",
-      "name": "【幸福貓】空氣鳳梨 宏都拉斯 Tillandsia hondurensis 空鳳 附精美花牌 陽台散光植物",
-      "variation": "宏都拉斯-L,單植株",
-      "price": "800",
-      "stock": 0,
-      "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbka-m8h9pmnn1pt371"
-    },
-    {
       "id": "24643836365_420",
       "name": "【幸福貓】空氣鳳梨 銀兔 Tillandsia 'Silver Form' 空鳳 附精美花牌 陽台散光植物",
       "variation": "銀兔,單植株",
@@ -1818,7 +1810,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk1-m8eb2udckq7494"
     },
     {
-      "id": "24593830505_423",
+      "id": "24593830505_422",
       "name": "【幸福貓】空氣鳳梨 小精靈 9855 Tillandsia ionantha 9855 空鳳 附精美花牌 陽台散光",
       "variation": "小精靈＃9855,單植株",
       "price": "190",
@@ -1826,7 +1818,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk8-m8e89bq2pi1s71"
     },
     {
-      "id": "24543825759_424",
+      "id": "24543825759_423",
       "name": "【幸福貓】空氣鳳梨 K燒 Tillandsia kautskyi 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "31號-K燒(一物一賣),植株+木座",
       "price": "2300",
@@ -1834,7 +1826,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7ra0h-mbg1sehws92mdf"
     },
     {
-      "id": "24443924407_426",
+      "id": "24443924407_425",
       "name": "【幸福貓】空氣鳳梨 樹猴x黃水晶 Tillandsia duratii × ixioides 空鳳 附精美花牌",
       "variation": "樹猴x黃水晶,單植株",
       "price": "550",
@@ -1842,7 +1834,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbka-m8h6qckeqvlx43"
     },
     {
-      "id": "24393846087_427",
+      "id": "24393846087_426",
       "name": "【幸福貓】空氣鳳梨 Kirschnekii Tillandsia kirschnekii 空鳳 附精美花牌 陽台散光",
       "variation": "Kirschnekii,植株+樹塊",
       "price": "960",
@@ -1850,7 +1842,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkc-m8ebznf692yh55"
     },
     {
-      "id": "24293841378_429",
+      "id": "24293841378_427",
       "name": "【幸福貓】空氣鳳梨 香檳x三色花 Tillandsia chiapensis × tricolor 空鳳 附精美花牌",
       "variation": "香檳x三色花,單植株",
       "price": "240",
@@ -1866,7 +1858,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbkc-m8myqgbl4mhzc2"
     },
     {
-      "id": "24093785155_432",
+      "id": "24093785155_431",
       "name": "【幸福貓】空氣鳳梨 霸王 Tillandsia xerographica 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "霸王,單植株",
       "price": "410",
@@ -1874,7 +1866,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l9-mnk0zvmsrjlw19"
     },
     {
-      "id": "24093785155_434",
+      "id": "24093785155_433",
       "name": "【幸福貓】空氣鳳梨 霸王 Tillandsia xerographica 空鳳 附精美花牌 陽台散光植物 懶人植物",
       "variation": "霸王-側芽,單植株",
       "price": "120",
@@ -1882,7 +1874,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-7rbk6-m8cynxnbvnnpa0"
     },
     {
-      "id": "24043778373_437",
+      "id": "24043778373_436",
       "name": "【幸福貓】空氣鳳梨 昴宿星團小精靈 Tillandsia ionantha 'Pleiades' 空鳳 附精美花牌",
       "variation": "昴宿星團小精靈/大,單植株",
       "price": "189",
@@ -1890,7 +1882,7 @@
       "cover": "https://s-cf-tw.shopeesz.com/file/tw-11134207-820l6-mv6wcocvk5jb82"
     },
     {
-      "id": "24043778373_439",
+      "id": "24043778373_438",
       "name": "【幸福貓】空氣鳳梨 昴宿星團小精靈 Tillandsia ionantha 'Pleiades' 空鳳 附精美花牌",
       "variation": "昴宿星團小精靈/小,單植株",
       "price": "79",
